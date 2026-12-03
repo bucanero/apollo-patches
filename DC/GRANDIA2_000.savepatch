@@ -8,6 +8,8 @@
 
 :GRANDIA2_00?
 
+{CH}31A=Ryudo;386=Elena;3F2=Millenia;45E=Roan;4CA=Tio;536=Mareg;5A2=Prince Roan{/CH}
+
 [LE:Max Gold 9999999]
 ;gold, u32 at 0x2C0
 200002C0 0098967F
@@ -19,3 +21,20 @@
 [LE:Max Magic Coins 99999]
 ;magic coins, u32 at 0x2C8
 200002C8 0001869F
+
+[Max Level 99]
+;character records at 0x31A + n*0x6C (name in the 0x10 bytes before): level u16, EXP u32, EXP to next level u32
+;level 99 samples all hold EXP 9999999 and 0 to next; stats are stored separately and are not changed
+set pointer:0x{CH}
+write next 0:63007F96980000000000
+
+[Max HP / MP / SP]
+;after the EXP fields, u16 pairs (current, max): HP at +0x0A, MP at +0x0E, SP at +0x12
+;caps from the samples: HP 9999, MP 999, SP 999
+set pointer:0x{CH}
+write next 0x0A:0F270F27E703E703E703E703
+
+[Max Attributes 999]
+;six u16 attribute stats at +0x16..+0x21 (samples go up to 845; 999 is the 3-digit display limit)
+set pointer:0x{CH}
+write next 0x16:E703E703E703E703E703E703
