@@ -21,5 +21,7 @@ V_TENNIS2___	TENNIS_2K2__	Virtua Tennis 2 / Tennis 2K2
 ARCADIA_E00?	S.ARCADIA001	Skies of Arcadia
 E.ARCADIA00?	S.ARCADIA001	Skies of Arcadia
 GRANDIA2_00?	GRANDIA2_000	Grandia II
+LODOSS__.00?	LODOSS__.001	Record of Lodoss War
 S.ARCADIA00?	S.ARCADIA001	Skies of Arcadia
+TRI_CRI__00?	TRI_CRI__001	Tricolore Crise
 TIME_STK.0??	TIME_STK.001	Time Stalkers
