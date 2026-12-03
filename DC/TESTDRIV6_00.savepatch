@@ -10,3 +10,10 @@
 [LE:Max Money 9999999]
 ;money, u32 at 0x3F0
 200003F0 0098967F
+
+[Unlock All Tracks]
+;one byte per track/event at 0x2054..0x2063, 01 in every "all tracks" save
+20002054 01010101
+20002058 01010101
+2000205C 01010101
+20002060 01010101
