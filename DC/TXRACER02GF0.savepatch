@@ -1,0 +1,13 @@
+; TXRACER02GF0
+; Tokyo Xtreme Racer 2
+; DC: TXRACER02GF0 SHUTOKOU2GF0
+; one patch for the US (TXRACER02GF0) and Japanese (SHUTOKOU2GF0) game files: same layout
+; codes by bucanero, offsets found by comparing apollo-saves DC samples
+; offsets are from the start of the VMS file (0x680-byte VMS header + 3 icons included)
+; the VMS header CRC (+0x46) is left alone: Apollo updates it when it writes the file back
+
+:*2GF0
+
+[LE:Max CP 9999999]
+;money (CP), u32 at 0x9A8
+200009A8 0098967F

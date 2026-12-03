@@ -1,0 +1,12 @@
+; TIME_STK.001
+; Time Stalkers
+; DC: TIME_STK.0??
+; codes by bucanero, offsets found by comparing apollo-saves DC samples
+; offsets are from the start of the VMS file (0x680-byte VMS header + 3 icons included)
+; the VMS header CRC (+0x46) is left alone: Apollo updates it when it writes the file back
+
+:TIME_STK.0??
+
+[LE:Max Gold 99999999]
+;gold, u32 at 0x6FE
+200006FE 05F5E0FF

@@ -1,0 +1,21 @@
+; GRANDIA2_000
+; Grandia II
+; DC: GRANDIA2_00?
+; US and Japanese game files share the name and layout
+; codes by bucanero, offsets found by comparing apollo-saves DC samples
+; offsets are from the start of the VMS file (0x280-byte VMS header + icon included)
+; the VMS header CRC (+0x46) is left alone: Apollo updates it when it writes the file back
+
+:GRANDIA2_00?
+
+[LE:Max Gold 9999999]
+;gold, u32 at 0x2C0
+200002C0 0098967F
+
+[LE:Max Special Coins 99999]
+;special coins, u32 at 0x2C4
+200002C4 0001869F
+
+[LE:Max Magic Coins 99999]
+;magic coins, u32 at 0x2C8
+200002C8 0001869F

@@ -1,0 +1,21 @@
+; S.ARCADIA001
+; Skies of Arcadia
+; DC: S.ARCADIA00? E.ARCADIA00? ARCADIA_E00?
+; one patch for the US (S.), Japanese (E.) and European (ARCADIA_E) game files: same layout
+; the 2048-byte download files (S.ARCADIAD0?, ...) are not covered
+; codes by bucanero, offsets found by comparing apollo-saves DC samples
+; offsets are from the start of the VMS file (0x280-byte VMS header + icon included)
+; the VMS header CRC (+0x46) is left alone: Apollo updates it when it writes the file back
+
+:*ARCADIA*00?
+
+[LE:Max Gold 99999999]
+;gold, u32 at 0x5DC
+200005DC 05F5E0FF
+
+[Update Checksum (Required)]
+;8-bit XOR of the game data 0x280..0x347B, stored at 0x347C
+set [x]:0
+set [x]:xor(0x280,0x347C,1)
+set [x]:left([x],1)
+write at 0x347C:[x]
