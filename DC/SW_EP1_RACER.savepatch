@@ -1,0 +1,13 @@
+; SW_EP1_RACER
+; Star Wars Episode I: Racer
+; DC: SW_EP1_RACER
+; codes by bucanero, unlock values copied from "everything unlocked" apollo-saves DC samples
+; offsets are from the start of the VMS file (0x280-byte VMS header + icon included)
+; the VMS header CRC (+0x46) is left alone: Apollo updates it when it writes the file back
+
+:SW_EP1_RACER
+
+[LE:Unlock All Tracks and Podracers]
+;bitmasks at 0x28C and 0x290, set to the values the "everything open" saves hold
+2000028C 0FFFFFFF
+20000290 007FFFFF

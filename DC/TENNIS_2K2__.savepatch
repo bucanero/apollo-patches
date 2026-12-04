@@ -1,0 +1,19 @@
+; TENNIS_2K2__
+; Virtua Tennis 2 / Tennis 2K2
+; DC: TENNIS_2K2__ V_TENNIS2___ POWER_SMASH2
+; one patch for Tennis 2K2 (US), Virtua Tennis 2 (EU) and Power Smash 2 (JP): same layout
+; codes by bucanero, unlock values copied from "everything unlocked" apollo-saves DC samples
+; offsets are from the start of the VMS file (0x280-byte VMS header + icon included)
+; the VMS header CRC (+0x46) is left alone: Apollo updates it when it writes the file back
+
+:*2*
+
+[LE:Unlock All (courts, wear, rackets)]
+;seven bitmasks at 0x294..0x2AF, set to the values every perfect save holds
+20000294 3FFFFFFF
+20000298 00007FFF
+2000029C 3FFFFFFF
+200002A0 00007FFF
+200002A4 00007FFF
+200002A8 000FFFFF
+200002AC 3FFFFFFF

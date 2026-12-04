@@ -1,0 +1,17 @@
+; VIRTUATENNIS
+; Virtua Tennis
+; DC: VIRTUATENNIS POWER_SMASH.
+; one patch for Virtua Tennis (US/EU) and Power Smash (JP): same layout
+; codes by bucanero, unlock values copied from "everything unlocked" apollo-saves DC samples
+; offsets are from the start of the VMS file (0x280-byte VMS header + icon included)
+; the VMS header CRC (+0x46) is left alone: Apollo updates it when it writes the file back
+
+:*
+
+[LE:Unlock All (players, courts, wear)]
+;bitmasks at 0x294..0x29F and 0x370..0x377, set to the values the perfect saves hold
+20000294 0FFFFFFF
+20000298 0007FFFF
+2000029C 000003FF
+20000370 0007FFFF
+20000374 FFFFFFFF

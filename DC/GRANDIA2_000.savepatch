@@ -1,0 +1,40 @@
+; GRANDIA2_000
+; Grandia II
+; DC: GRANDIA2_00?
+; US and Japanese game files share the name and layout
+; codes by bucanero, offsets found by comparing apollo-saves DC samples
+; offsets are from the start of the VMS file (0x280-byte VMS header + icon included)
+; the VMS header CRC (+0x46) is left alone: Apollo updates it when it writes the file back
+
+:GRANDIA2_00?
+
+{CH}31A=Ryudo;386=Elena;3F2=Millenia;45E=Roan;4CA=Tio;536=Mareg;5A2=Prince Roan{/CH}
+
+[LE:Max Gold 9999999]
+;gold, u32 at 0x2C0
+200002C0 0098967F
+
+[LE:Max Special Coins 99999]
+;special coins, u32 at 0x2C4
+200002C4 0001869F
+
+[LE:Max Magic Coins 99999]
+;magic coins, u32 at 0x2C8
+200002C8 0001869F
+
+[Character Max Level 99]
+;character records at 0x31A + n*0x6C (name in the 0x10 bytes before): level u16, EXP u32, EXP to next level u32
+;level 99 samples all hold EXP 9999999 and 0 to next; stats are stored separately and are not changed
+set pointer:0x{CH}
+write next 0:63007F96980000000000
+
+[Character Max HP / MP / SP]
+;after the EXP fields, u16 pairs (current, max): HP at +0x0A, MP at +0x0E, SP at +0x12
+;caps from the samples: HP 9999, MP 999, SP 999
+set pointer:0x{CH}
+write next 0x0A:0F270F27E703E703E703E703
+
+[Character Max Attributes 999]
+;six u16 attribute stats at +0x16..+0x21 (samples go up to 845; 999 is the 3-digit display limit)
+set pointer:0x{CH}
+write next 0x16:E703E703E703E703E703E703

@@ -1,0 +1,14 @@
+; RE_CV000.SYS
+; Resident Evil Code: Veronica (system file)
+; DC: RE_CV000.SYS VERONICA.SYS
+; one patch for the US/EU (RE_CV000.SYS) and Japanese Biohazard (VERONICA.SYS) system files: same layout
+; the game save files (RE_CV000.0??, VERONICA.0??) are not covered
+; codes by bucanero, unlock values copied from "everything unlocked" apollo-saves DC samples
+; offsets are from the start of the VMS file (0x280-byte VMS header + icon included)
+; the VMS header CRC (+0x46) is left alone: Apollo updates it when it writes the file back
+
+:*.SYS
+
+[LE:Unlock All Secrets (modes, characters, weapons)]
+;secrets bitmask, u32 at 0x284: 0x80001FFF in every "all secrets" save
+20000284 80001FFF

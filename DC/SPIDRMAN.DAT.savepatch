@@ -1,0 +1,16 @@
+; SPIDRMAN.DAT
+; Spider-Man
+; DC: SPIDRMAN.DAT
+; codes by bucanero, unlock values copied from "everything unlocked" apollo-saves DC samples
+; offsets are from the start of the VMS file (0x280-byte VMS header + icon included)
+; the VMS header CRC (+0x46) is left alone: Apollo updates it when it writes the file back
+
+:SPIDRMAN.DAT
+
+[Unlock All (costumes, comics, storyboards)]
+;unlock bitmasks 0x500..0x513, all 0xFF in the "everything unlocked" saves
+20000500 FFFFFFFF
+20000504 FFFFFFFF
+20000508 FFFFFFFF
+2000050C FFFFFFFF
+20000510 FFFFFFFF

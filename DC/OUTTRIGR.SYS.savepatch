@@ -1,0 +1,13 @@
+; OUTTRIGR.SYS
+; Outtrigger
+; DC: OUTTRIGR.SYS
+; codes by bucanero, unlock values copied from "everything unlocked" apollo-saves DC samples
+; offsets are from the start of the VMS file (0x280-byte VMS header + icon included)
+; the VMS header CRC (+0x46) is left alone: Apollo updates it when it writes the file back
+
+:OUTTRIGR.SYS
+
+[LE:Unlock All (characters, weapons, stages)]
+;unlock masks, u32 at 0x518 and 0x60C: 0xFFFFFFFF in the fullest "all unlocked" saves
+20000518 FFFFFFFF
+2000060C FFFFFFFF

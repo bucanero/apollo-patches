@@ -1,0 +1,40 @@
+; S.ARCADIA001
+; Skies of Arcadia
+; DC: S.ARCADIA00? E.ARCADIA00? ARCADIA_E00?
+; one patch for the US (S.), Japanese (E.) and European (ARCADIA_E) game files: same layout
+; the 2048-byte download files (S.ARCADIAD0?, ...) are not covered
+; codes by bucanero, offsets found by comparing apollo-saves DC samples
+; offsets are from the start of the VMS file (0x280-byte VMS header + icon included)
+; the VMS header CRC (+0x46) is left alone: Apollo updates it when it writes the file back
+
+:*ARCADIA*00?
+
+{CH}290=Vyse;2EC=Aika;348=Fina;3A4=Drachma;400=Enrique;45C=Gilder{/CH}
+
+[LE:Max Gold 99999999]
+;gold, u32 at 0x5DC
+200005DC 05F5E0FF
+
+[Character Max Stats]
+;character records at 0x290 + n*0x5C, starting with the name: MP current/max u8 at +0x0D/+0x0E,
+;HP current/max u16 at +0x18/+0x1A, Power/Will/Vigor u16 at +0x3A/+0x3C/+0x3E, Quick u16 at +0x42
+;caps from the samples: HP 9999, MP 99, stats 999; Agile (+0x40) and the u16 at +0x44 are left alone
+set pointer:0x{CH}
+write next 0x0D:6363
+write next 0x18:0F270F27
+write next 0x3A:E703E703E703
+write next 0x42:E703
+
+[Character Max Level 99]
+;level u8 at +0x0B and EXP u32 at +0x24 of the character record; every level 99 sample holds EXP 99999999
+;stats are stored separately and are not changed (see Max Stats)
+set pointer:0x{CH}
+write next 0x0B:63
+write next 0x24:FFE0F505
+
+[Update Checksum (Required)]
+;8-bit XOR of the game data 0x280..0x347B, stored at 0x347C
+set [x]:0
+set [x]:xor(0x280,0x347C,1)
+set [x]:left([x],1)
+write at 0x347C:[x]
