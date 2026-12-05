@@ -1,12 +1,13 @@
-; TIME_STK.001
-; Time Stalkers
-; DC: TIME_STK.0??
+; T-40202N
+; Tokyo Xtreme Racer
+; DC: SHUTOKOUB000
+; US and Japanese (Shutokou Battle) game files share the name and layout
 ; codes by bucanero, offsets found by comparing apollo-saves DC samples
 ; offsets are from the start of the VMS file (0x680-byte VMS header + 3 icons included)
 ; the VMS header CRC (+0x46) is left alone: Apollo updates it when it writes the file back
 
-:TIME_STK.0??
+:SHUTOKOUB000
 
-[LE:Max Gold 99999999]
-;gold, u32 at 0x6FE
-200006FE 05F5E0FF
+[LE:Max CP 9999999]
+;money (CP), u32 at 0x684
+20000684 0098967F

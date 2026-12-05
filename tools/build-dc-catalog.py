@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
 """
-Build dctitleid.txt, the catalog apollo-ps3 uses to find the patch for a
-Dreamcast VMU save.
+Build dctitleid.txt, the catalog apollo-dc, apollo-ps3, apollo-ps4 and
+apollo-vita use to find the patch for a Dreamcast VMU save.
 
 VMU saves carry no title ID: a game names its files itself (SONICADV_002,
 SONICADV_501, ...), often differently per region (MVLVS.C2_SYS in Japan,
 MVLVSCP2_SYS in the US). So each DC patch lists, in its header, the file
-names it handles, one wildcard pattern per line:
+names it handles, one wildcard pattern per line. A patch is named after the
+game's disc product number (main release: US, else Japan, else Europe), the
+same game ID the Saves DB uses:
 
-    ; MVLVSCP2_SYS
+    ; T-1212N
     ; Marvel vs. Capcom 2: New Age of Heroes
     ; DC: MVLVSCP2_SYS
     ; DC: MVLVS.C2_SYS
@@ -19,9 +21,8 @@ and this script collects them into one tab-separated file:
 
 The app takes the first pattern that matches a save's name (case-insensitive,
 '*' and '?' wildcards), so lines are sorted most specific first: exact names,
-then patterns with more literal characters. A patch without "; DC:" lines is
-listed under its own file name, so an exact-name patch is never shadowed by a
-broader pattern from another one.
+then patterns with more literal characters. Every patch needs "; DC:" lines:
+its file name is a disc ID, not a VMU file name.
 
 Usage: build-dc-catalog.py <DC patches dir> <output file>
 """
@@ -81,7 +82,9 @@ def main(src, out):
         patch_id = entry[: -len(".savepatch")]
         patterns, title = read_header(os.path.join(src, entry))
         if not patterns:
-            patterns = [patch_id]
+            print(f"error: {entry}: no '; DC:' lines (the VMU file names it patches)", file=sys.stderr)
+            errors += 1
+            continue
 
         for pattern in patterns:
             if "\t" in pattern or len(pattern.replace("*", "")) > VMU_NAME_MAX:

@@ -1,14 +1,16 @@
-; ILLBLEED.SAV
-; Illbleed
-; DC: ILLBLEED.SAV
-; the mini-game file (ILLBLEED.OMK) is not covered
+; T-40218N
+; Record of Lodoss War
+; DC: LODOSS__.00?
 ; codes by bucanero, offsets found by comparing apollo-saves DC samples
 ; offsets are from the start of the VMS file (0x280-byte VMS header + icon included)
 ; the VMS header CRC (+0x46) is left alone: Apollo updates it when it writes the file back
 
-:ILLBLEED.SAV
+:LODOSS__.00?
 
 [LE:Max Money 99999999]
-;money, u32 at 0x2A8 with a second copy at 0x308 (always equal in the samples)
-200002A8 05F5E0FF
-20000308 05F5E0FF
+;money, u32 at 0x2BA8
+20002BA8 05F5E0FF
+
+[LE:Max EXP 9999999]
+;experience, u32 at 0x2C98: every level 100 sample holds 9999999
+20002C98 0098967F

@@ -1,12 +1,14 @@
-; TRI_CRI__001
-; Tricolore Crise
-; DC: TRI_CRI__00?
+; T-46001N
+; Illbleed
+; DC: ILLBLEED.SAV
+; the mini-game file (ILLBLEED.OMK) is not covered
 ; codes by bucanero, offsets found by comparing apollo-saves DC samples
 ; offsets are from the start of the VMS file (0x280-byte VMS header + icon included)
 ; the VMS header CRC (+0x46) is left alone: Apollo updates it when it writes the file back
 
-:TRI_CRI__00?
+:ILLBLEED.SAV
 
-[LE:Max Money 999999]
-;money, u32 at 0x834
-20000834 000F423F
+[LE:Max Money 99999999]
+;money, u32 at 0x2A8 with a second copy at 0x308 (always equal in the samples)
+200002A8 05F5E0FF
+20000308 05F5E0FF
