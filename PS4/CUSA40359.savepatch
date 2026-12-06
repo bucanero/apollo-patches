@@ -1,0 +1,14 @@
+;CUSA40359
+;Ys X: Nordics
+;checksum by Bucanero
+
+:*user.dat
+
+[Python:Fix custom CRC32 (Required)]
+import loh_trails
+import ubinascii
+
+ys_crc = loh_trails.loh_trails_crc32(savedata, 12)
+print("New CRC:", ubinascii.hexlify(ys_crc))
+
+savedata[4:8] = ys_crc
