@@ -98,17 +98,77 @@ D00002A5 02110000
 200002C0 63636363
 000002C4 00000063
 
-[BE:Party Members Persona EXP 9,999,999]
-; Ryuji to Kasumi; they level up after the next battle
-42000344 0098967F
-400902A8 00000000
+[BE:Ryuji Sakamoto - Persona EXP 9,999,999]
+; levels up after the next battle
+20000344 0098967F
 
-[Party Members Persona Max Stats 99]
-; Ryuji to Kasumi
-42000358 63636363
-400902A8 00000000
-4000035C 00000063
-400902A8 00000000
+[Ryuji Sakamoto - Persona Max Stats 99]
+20000358 63636363
+0000035C 00000063
+
+[BE:Morgana - Persona EXP 9,999,999]
+; levels up after the next battle
+200005EC 0098967F
+
+[Morgana - Persona Max Stats 99]
+20000600 63636363
+00000604 00000063
+
+[BE:Ann Takamaki - Persona EXP 9,999,999]
+; levels up after the next battle
+20000894 0098967F
+
+[Ann Takamaki - Persona Max Stats 99]
+200008A8 63636363
+000008AC 00000063
+
+[BE:Yusuke Kitagawa - Persona EXP 9,999,999]
+; levels up after the next battle
+20000B3C 0098967F
+
+[Yusuke Kitagawa - Persona Max Stats 99]
+20000B50 63636363
+00000B54 00000063
+
+[BE:Makoto Niijima - Persona EXP 9,999,999]
+; levels up after the next battle
+20000DE4 0098967F
+
+[Makoto Niijima - Persona Max Stats 99]
+20000DF8 63636363
+00000DFC 00000063
+
+[BE:Haru Okumura - Persona EXP 9,999,999]
+; levels up after the next battle
+2000108C 0098967F
+
+[Haru Okumura - Persona Max Stats 99]
+200010A0 63636363
+000010A4 00000063
+
+[BE:Futaba Sakura - Persona EXP 9,999,999]
+; levels up after the next battle
+20001334 0098967F
+
+[Futaba Sakura - Persona Max Stats 99]
+20001348 63636363
+0000134C 00000063
+
+[BE:Goro Akechi - Persona EXP 9,999,999]
+; levels up after the next battle
+200015DC 0098967F
+
+[Goro Akechi - Persona Max Stats 99]
+200015F0 63636363
+000015F4 00000063
+
+[BE:Kasumi Yoshizawa - Persona EXP 9,999,999]
+; levels up after the next battle
+20001884 0098967F
+
+[Kasumi Yoshizawa - Persona Max Stats 99]
+20001898 63636363
+0000189C 00000063
 
 [Battle Items x99]
 ; recovery items, ofuda, magatama, bombs, vials and sprays
