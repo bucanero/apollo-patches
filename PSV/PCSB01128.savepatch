@@ -1,0 +1,16 @@
+;PCSB01128
+;Ys VIII: Lacrimosa of DANA
+;checksum by Bucanero
+
+:data*.dat
+
+[Python:Fix custom Checksum (Required)]
+import loh_trails
+import ustruct as struct
+
+data_csum, size_csum = struct.unpack_from("<II", savedata, len(savedata) - 8)
+print("Old checksum: {:08X} {:08X}".format(data_csum, size_csum))
+
+data_csum, size_csum = loh_trails.loh_trails_checksum(savedata)
+struct.pack_into("<II", savedata, len(savedata) - 8, data_csum, size_csum)
+print("New checksum: {:08X} {:08X}".format(data_csum, size_csum))
