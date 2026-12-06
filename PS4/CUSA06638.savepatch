@@ -1,116 +1,202 @@
 ; CUSA06638
 ; PS4 Persona 5
+;
+; Save data is big-endian: codes use the [BE:] prefix (apollo-lib v3.0.0+).
+; Layout from KingdomSaveEditor (Xeeynamo): party records 0x48 + n*0x2A8,
+; 12 persona slots of 0x30 at +0x4C (+0x08 EXP, +0x1C St/Ma/En/Ag/Lu);
+; item counts at 0x1852 (melee), 0x1C52 (armor), 0x2052 (accessory), 0x2252 (consumable),
+; 0x2552 (material), 0x2952 (skill card), 0x2B52 (outfit), 0x2C52 (ranged) + item id
 
 :DATA.DAT
 
-[Money 9999999]
+[BE:Money 9999999]
 20002D5A 0098967F
 
-[Fishing points]
+[BE:Fishing points]
 20003336 0098967F
 
-[Hero EXP MAX]
+[BE:Hero EXP MAX]
 2000006C 0098967F
 
-[Hero 6 Equipped Personas EXP MAX]
-4200009C 0098967F
-40060030 00000000
+[BE:Hero Persona Stock EXP MAX]
+; only slots holding a persona are changed; they level up after the next battle
+D0000095 01110000
+2000009C 0098967F
+D00000C5 01110000
+200000CC 0098967F
+D00000F5 01110000
+200000FC 0098967F
+D0000125 01110000
+2000012C 0098967F
+D0000155 01110000
+2000015C 0098967F
+D0000185 01110000
+2000018C 0098967F
+D00001B5 01110000
+200001BC 0098967F
+D00001E5 01110000
+200001EC 0098967F
+D0000215 01110000
+2000021C 0098967F
+D0000245 01110000
+2000024C 0098967F
+D0000275 01110000
+2000027C 0098967F
+D00002A5 01110000
+200002AC 0098967F
 
-[Hero 6 Equipped Persona MAX Stat]
-420000B0 63636363
-40060030 00000000
-400000B4 00000063
-40060030 00000000
+[BE:Hero Persona Stock MAX Stat]
+; only slots holding a persona are changed
+D0000095 02110000
+200000B0 63636363
+000000B4 00000063
+D00000C5 02110000
+200000E0 63636363
+000000E4 00000063
+D00000F5 02110000
+20000110 63636363
+00000114 00000063
+D0000125 02110000
+20000140 63636363
+00000144 00000063
+D0000155 02110000
+20000170 63636363
+00000174 00000063
+D0000185 02110000
+200001A0 63636363
+000001A4 00000063
+D00001B5 02110000
+200001D0 63636363
+000001D4 00000063
+D00001E5 02110000
+20000200 63636363
+00000204 00000063
+D0000215 02110000
+20000230 63636363
+00000234 00000063
+D0000245 02110000
+20000260 63636363
+00000264 00000063
+D0000275 02110000
+20000290 63636363
+00000294 00000063
+D00002A5 02110000
+200002C0 63636363
+000002C4 00000063
 
-[Ryuji Sakamoto - EXP MAX]
+; Hero's persona stock: pick the slot (1-12, the order the slots are stored in the save).
+; The pointer is set to the slot's start; an empty slot is left unchanged.
+{SL}0094=Persona 1;00C4=Persona 2;00F4=Persona 3;0124=Persona 4;0154=Persona 5;0184=Persona 6;01B4=Persona 7;01E4=Persona 8;0214=Persona 9;0244=Persona 10;0274=Persona 11;02A4=Persona 12{/SL}
+
+[BE:Hero Persona Stock - Single Persona EXP MAX]
+; levels up after the next battle
+95000000 0000{SL}
+D8000001 01110000
+28000008 0098967F
+
+[BE:Hero Persona Stock - Single Persona MAX Stat]
+95000000 0000{SL}
+D8000001 02110000
+2800001C 63636363
+08000020 00000063
+
+[BE:Ryuji Sakamoto - EXP MAX]
 20000344 0098967F
 
-[Ryuji Sakamoto - Persona MAX Stat]
+[BE:Ryuji Sakamoto - Persona MAX Stat]
 20000358 63636363
 0000035C 00000063
 
-[Morgana - EXP MAX]
+[BE:Morgana - EXP MAX]
 200005EC 0098967F
 
-[Morgana - Persona MAX Stat]
+[BE:Morgana - Persona MAX Stat]
 20000600 63636363
 00000604 00000063
 
-[Ann Takamaki - EXP MAX]
+[BE:Ann Takamaki - EXP MAX]
 20000894 0098967F
 
-[Ann Takamaki - Persona MAX Stat]
+[BE:Ann Takamaki - Persona MAX Stat]
 200008A8 63636363
 000008AC 00000063
 
-[Yusuke Kitagawa - EXP MAX]
+[BE:Yusuke Kitagawa - EXP MAX]
 20000B3C 0098967F
 
-[Yusuke Kitagawa - Persona MAX Stat]
+[BE:Yusuke Kitagawa - Persona MAX Stat]
 20000B50 63636363
 00000B54 00000063
 
-[Makoto Niijima - EXP MAX]
+[BE:Makoto Niijima - EXP MAX]
 20000DE4 0098967F
 
-[Makoto Niijima - Persona MAX Stat]
-20000DE8 63636363
-00000DEC 00000063
+[BE:Makoto Niijima - Persona MAX Stat]
+20000DF8 63636363
+00000DFC 00000063
 
-[Haru Okumura - EXP MAX]
+[BE:Haru Okumura - EXP MAX]
 2000108C 0098967F
 
-[Haru Okumura - Persona MAX Stat]
+[BE:Haru Okumura - Persona MAX Stat]
 200010A0 63636363
 000010A4 00000063
 
-[Futaba Sakura - EXP MAX]
+[BE:Futaba Sakura - EXP MAX]
 20001334 0098967F
 
-[Futaba Sakura - Persona MAX Stat]
-20001338 63636363
-0000133C 00000063
+[BE:Futaba Sakura - Persona MAX Stat]
+20001348 63636363
+0000134C 00000063
 
-[Goro Akechi - EXP MAX]
+[BE:Goro Akechi - EXP MAX]
 200015DC 0098967F
 
-[Goro Akechi - Persona MAX Stat]
+[BE:Goro Akechi - Persona MAX Stat]
 200015F0 63636363
 000015F4 00000063
 
-[All Characters - EXP MAX]
+[BE:All Characters - EXP MAX]
 42000344 0098967F
 400802A8 00000000
 
-[All Characters - Persona MAX Stat Other Than The Hero]
+[BE:All Characters - Persona MAX Stat Other Than The Hero]
 42000358 63636363
 400802A8 00000000
 4000035C 00000063
 400802A8 00000000
 
-[Knowledge Lv. 4 (just do one to max it)]
+[BE:Max Social Stats]
+; Knowledge, Charm, Proficiency, Guts, Kindness = 300 points
+10012512 0000012C
+10012514 0000012C
+10012516 0000012C
+10012518 0000012C
+1001251A 0000012C
+
+[BE:Knowledge Lv. 4 (just do one to max it)]
 00012513 000000BF
 
-[Charm Lv. 4(just do one to max it)]
+[BE:Charm Lv. 4(just do one to max it)]
 00012515 00000083
 
-[Proficiency Lv. 4(just do one to max it)]
+[BE:Proficiency Lv. 4(just do one to max it)]
 00012517 00000056
 
-[Guts Lv. 4(just do one to max it)]
+[BE:Guts Lv. 4(just do one to max it)]
 00012519 00000070
 
-[Kindness Lv. 4(just do one to max it)]
+[BE:Kindness Lv. 4(just do one to max it)]
 0001251B 00000087
 
-[Max Friendship Points for All Confidants]
+[BE:Max Friendship Points for All Confidants]
 400122DF 000000FF
 40160010 00000000
 
-[Futaba 249 navi for trophy]
+[BE:Futaba 249 navi for trophy]
 0001470B 000000F9
 
-[Consumables & Materials 98 v2.0]
+[BE:Consumables & Materials 98 v2.0]
 40002253 00000062
 40100001 00000000
 40002264 00000062
@@ -182,11 +268,16 @@
 4000244B 00000062
 40050001 00000000
 
-[Materials 98]
+[BE:Materials 98]
 400022BF 00000062
 400B0001 00000000
 
-[All Skill Cards]
+[BE:Ores and Gems x99]
+; Grooved Gold to Diamond
+400025D4 00000063
+40150001 00000000
+
+[BE:All Skill Cards]
 40002953 0000005A
 40CF0001 00000000
 40002A24 0000005A
@@ -201,21 +292,21 @@
 40200001 00000000
 00002AD4 0000005A
 
-[Eternal Lockpick - Open any treasure chests]
+[BE:Eternal Lockpick - Open any treasure chests]
 000023A3 00000001
 
-[Reserve Ammo x99]
+[BE:Reserve Ammo x99]
 000023A4 00000063
 
-[Omnipotent Orb - Null all except Almighty]
+[BE:Omnipotent Orb - Null all except Almighty]
 0000213A 00000009
 
-[Black Weapons]
+[BE:Black Weapons]
 40002C62 00000009
 40C20001 00000000
 2000193B 00000900
 
-[Weapons]
+[BE:Weapons]
 40001854 00000002
 40180001 00000000
 1000186D 00000202
@@ -243,7 +334,7 @@
 20001941 00020202
 10001945 00020202
 
-[Guns]
+[BE:Guns]
 40002C62 00000002
 40C20001 00000000
 40002D26 00000002
@@ -251,7 +342,7 @@
 40002D32 00000002
 401D0001 00000000
 
-[Armours]
+[BE:Armours]
 40001C53 0000000A
 400A0001 00000000
 40001C5F 0000000A
@@ -271,7 +362,7 @@
 40001CFE 0000000A
 40120001 00000000
 
-[All Accessories]
+[BE:All Accessories]
 40002053 0000000F
 40BD0001 00000000
 40002112 0000000F
@@ -279,11 +370,11 @@
 40002118 0000000F
 403A0001 00000000
 
-[All Costumes]
+[BE:All Costumes]
 40002B54 00000001
 40B40001 00000000
 
-[100% Personas in Compendium]
+[BE:100% Personas in Compendium]
 42003607 01000101
 41410030 00000100
 4200360E 0098967F
@@ -411,7 +502,7 @@
 ; More Skill digits here
 ; http://web.save-editor.com/bbs/patchcode/ps3/file_1897.txt
 
-[Hero - Persona 1 Skills 1-8]
+[BE:Hero - Persona 1 Skills 1-8]
 100000A0 0000XXXX
 100000A2 0000XXXX
 100000A4 0000XXXX
@@ -421,7 +512,7 @@
 100000AC 0000XXXX
 100000AE 0000XXXX
 
-[Hero - Persona 2 Skills 1-8]
+[BE:Hero - Persona 2 Skills 1-8]
 100000D0 0000XXXX
 100000D2 0000XXXX
 100000D4 0000XXXX
@@ -431,7 +522,7 @@
 100000DC 0000XXXX
 100000DE 0000XXXX
 
-[Hero - Persona 3 Skills 1-8]
+[BE:Hero - Persona 3 Skills 1-8]
 10000100 0000XXXX
 10000102 0000XXXX
 10000104 0000XXXX
@@ -441,7 +532,7 @@
 1000010C 0000XXXX
 1000010E 0000XXXX
 
-[Hero - Persona 4 Skills 1-8]
+[BE:Hero - Persona 4 Skills 1-8]
 10000140 0000XXXX
 10000142 0000XXXX
 10000144 0000XXXX
@@ -451,7 +542,7 @@
 1000014C 0000XXXX
 1000014E 0000XXXX
 
-[Hero - Persona 5 Skills 1-8]
+[BE:Hero - Persona 5 Skills 1-8]
 10000170 0000XXXX
 10000172 0000XXXX
 10000174 0000XXXX
@@ -461,7 +552,7 @@
 1000017C 0000XXXX
 1000017E 0000XXXX
 
-[Hero - Persona 6 Skills 1-8]
+[BE:Hero - Persona 6 Skills 1-8]
 100001A0 0000XXXX
 100001A2 0000XXXX
 100001A4 0000XXXX
@@ -471,7 +562,7 @@
 100001AC 0000XXXX
 100001AE 0000XXXX
 
-[Ryuji Sakamoto - Skills 1-8]
+[BE:Ryuji Sakamoto - Skills 1-8]
 10000348 0000XXXX
 1000034A 0000XXXX
 1000034C 0000XXXX
@@ -481,7 +572,7 @@
 10000354 0000XXXX
 10000356 0000XXXX
 
-[Morgana - Skills 1-8]
+[BE:Morgana - Skills 1-8]
 100005F0 0000XXXX
 100005F2 0000XXXX
 100005F4 0000XXXX
@@ -491,7 +582,7 @@
 100005FC 0000XXXX
 100005FE 0000XXXX
 
-[Ann Takamaki - Skills 1-8]
+[BE:Ann Takamaki - Skills 1-8]
 10000898 0000XXXX
 1000089A 0000XXXX
 1000089C 0000XXXX
@@ -501,7 +592,7 @@
 100008A4 0000XXXX
 100008A6 0000XXXX
 
-[Yusuke Kitagawa - Skills 1-8]
+[BE:Yusuke Kitagawa - Skills 1-8]
 10000B40 0000XXXX
 10000B42 0000XXXX
 10000B44 0000XXXX
@@ -511,7 +602,7 @@
 10000B4C 0000XXXX
 10000B4E 0000XXXX
 
-[Makoto Niijima - Skill 1-8]
+[BE:Makoto Niijima - Skill 1-8]
 10000DE8 0000XXXX
 10000DEA 0000XXXX
 10000DEC 0000XXXX
@@ -521,7 +612,7 @@
 10000DF4 0000XXXX
 10000DF6 0000XXXX
 
-[Haru Okumura Skills 1-8]
+[BE:Haru Okumura Skills 1-8]
 10001090 0000XXXX
 10001092 0000XXXX
 10001094 0000XXXX
@@ -531,7 +622,7 @@
 1000109C 0000XXXX
 1000109E 0000XXXX
 
-[Futaba Sakura - Skills 1-8]
+[BE:Futaba Sakura - Skills 1-8]
 10001338 0000XXXX
 1000133A 0000XXXX
 1000133C 0000XXXX
@@ -541,7 +632,7 @@
 10001344 0000XXXX
 10001346 0000XXXX
 
-[Goro Akechi - Skills 1-8]
+[BE:Goro Akechi - Skills 1-8]
 100015E0 0000XXXX
 100015E2 0000XXXX
 100015E4 0000XXXX
@@ -776,7 +867,7 @@
 ; 131 black Rider
 ; 134 Pazusu
 
-[Hero Persona Slot 1-6]
+[BE:Hero Persona Slot 1-6]
 10000096 0000XXXX
 100000C6 0000XXXX
 100000F6 0000XXXX
