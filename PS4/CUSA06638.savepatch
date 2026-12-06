@@ -84,6 +84,22 @@ D00002A5 02110000
 200002C0 63636363
 000002C4 00000063
 
+; Hero's persona stock: pick the slot (1-12, the order the slots are stored in the save).
+; The pointer is set to the slot's start; an empty slot is left unchanged.
+{SL}0094=Persona 1;00C4=Persona 2;00F4=Persona 3;0124=Persona 4;0154=Persona 5;0184=Persona 6;01B4=Persona 7;01E4=Persona 8;0214=Persona 9;0244=Persona 10;0274=Persona 11;02A4=Persona 12{/SL}
+
+[BE:Hero Persona Stock - Single Persona EXP MAX]
+; levels up after the next battle
+95000000 0000{SL}
+D8000001 01110000
+28000008 0098967F
+
+[BE:Hero Persona Stock - Single Persona MAX Stat]
+95000000 0000{SL}
+D8000001 02110000
+2800001C 63636363
+08000020 00000063
+
 [BE:Ryuji Sakamoto - EXP MAX]
 20000344 0098967F
 
