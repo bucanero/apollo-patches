@@ -13,3 +13,18 @@
 [LE:Max Yen 99999999]
 ;yen, u32 at +0x18 in the selected slot block
 2000{SL} 05F5E0FF
+
+[Convert Save to PAL Version (for Shenmue II PAL)]
+;region tag at 0x680: "SHEU" + 0xFA (US) or "SHEN" + 0xE6 (Japan) becomes "SHEE" + 0x010E (Europe), plus 0x58 at 0x689
+;lets a US or Japanese Shenmue save be loaded by the European Shenmue II
+00000683 00000045
+00000684 0000000E
+00000685 00000001
+00000689 00000058
+
+[Convert Save to USA Version]
+;reverts the EURO conversion: region tag at 0x680 back to "SHEU" + 0xFA (US), and 0x00 at 0x689 as in every US sample
+00000683 00000055
+00000684 000000FA
+00000685 00000000
+00000689 00000000
