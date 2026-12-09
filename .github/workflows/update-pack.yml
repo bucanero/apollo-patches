@@ -1,11 +1,12 @@
 name: Build update packs and site
 
 # Everything published to GitHub Pages is built here from the patches as
-# pushed; nothing generated is committed, except dctitleid.txt (see
-# check-dc-catalog.yml, which keeps the committed copy in step with DC/).
-# dcsavedb.txt (Dreamcast VMU file name -> Saves DB game) is generated here
-# from apollo-saves' DC/ (tools/gen_savedb.py) plus the hand-kept
-# dcsavedb-extra.txt, and not committed.
+# pushed; nothing generated is committed, except dctitleid.txt and
+# dcsavedb.txt. Both are rebuilt here too, so the packs are always current:
+# dctitleid.txt from DC/ (check-dc-catalog.yml keeps the committed copy in
+# step), dcsavedb.txt (Dreamcast VMU file name -> Saves DB game) from
+# apollo-saves' DC/ (tools/gen_savedb.py) plus the hand-kept
+# tools/dcsavedb-extra.txt (check-dc-savedb.yml keeps that copy in step).
 #
 #   <PLATFORM>/apollo-*-update.zip   what the console apps download
 #                                    (ONLINE_PATCH_URL in each app); these
@@ -59,7 +60,7 @@ jobs:
           git -C .apollo-saves sparse-checkout set DC
 
       - name: Build DC Saves DB index
-        run: python3 tools/gen_savedb.py .apollo-saves dcsavedb.txt --extra dcsavedb-extra.txt
+        run: python3 tools/gen_savedb.py .apollo-saves dcsavedb.txt --extra tools/dcsavedb-extra.txt
 
       - name: Create PS3 update file
         run: |

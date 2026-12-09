@@ -1,0 +1,502 @@
+PSO______SYS	MK-51193	Phantasy Star Online Ver. 2
+TDVRALLY_???	T-15110N	Test Drive V-Rally
+102DALMATIAN	T-36803N	Disney's 102 Dalmatians - Puppies to the Rescue
+18WHDATA.SYS	MK-51064	18 Wheeler - American Pro Trucker
+1STEEL_W.PLN	T-40401N	Tom Clancy's Rainbow Six with Eagle Watch Missions
+21TWOONE.SYS	T-46504M	21 - Two One
+4WHLTHNDR_BK	T-9708N	4 Wheel Thunder
+7HIKAN2SV000	T-7604M	Nanatsu no Hikan - Senritsu no Bishou
+7THCRSEV_000	T-41301N	Seventh Cross Evolution
+AEROWING.SYS	T-40201N	AeroWings
+AF_DELTA.SYS	T-9501N	AirForce Delta
+ALSTRACE.SAV	T-17703N	Suzuki Alstare - Extreme Racing
+AM_SARGE.SAV	T-9715N	Army Men - Sarge's Heroes
+ANGELPRE_SYS	T-20107M	Angel Present
+AQUAGTRACING	T-40509D-50	Aqua GT
+ARMADA00.DAT	T-40301N	Armada
+ARMAGEDDONDC	T-40601N	Worms Armageddon
+AYA_PROJ.SYS	T-46303M	Shin Seiki Evangelion - Ayanami Ikusei Keikaku
+BANGAIODC001	T-40217N	Bangai-O
+BASSFISHING2	MK-51166	Sega Bass Fishing 2
+BASS_FISHING	MK-51006	Sega Bass Fishing
+BERSERK_DATA	T-36805N	Sword of the Berserk - Guts' Rage
+BH_SARA01SYS	T-1243M	Bounty Hunter Sara - Holy Mountain no Teiou
+BIOHAZRD2A06	T-1214M	Biohazard 2 - Value Plus
+BLTZ2000.SYS	T-9703N	NFL Blitz 2000
+BOMBERONLINE	MK-51065	Bomberman Online
+BOMB_HEH_SYS	T-42903M	Bomber Hehhe!
+BORDERDOWNDC	T-46702M	Border Down
+BUGGYHEA.SYS	T-6801M	Buggy Heat
+BUST_A_MOVE4	T-8117N	Bust-A-Move 4
+BUZZ2000.000	T-13007N	Disney-Pixar Buzz Lightyear of Star Command
+CANNONSP_001	T-1215N	Cannon Spike
+CANVAS__.SYS	T-20108M	Canvas - Sepia-iro no Motif
+CAPVSSNK_SYS	T-1217M	Capcom vs. SNK - Millennium Fight 2000
+CCS_TOMO.001	HDR-0115	Cardcaptor Sakura - Tomoyo no Video Daisakusen
+CENTIPEDE_01	T-40602N	Centipede
+CF2R_DC_SAVE	T-46901M	Castle Fantasia - Seima Taisen
+CHAOSFLD_SYS	T-47801M	Chaos Field
+CHICKENRUNDC	T-36811N	Chicken Run
+CNBLDATA.001	T-15127N	Charge 'N Blast
+COMICPARTY00	T-38301M	Comic Party
+COOLBOAR.SYS	T-36901M	Cool Boarders Burrrn!
+COOLCOOL.SYS	T-3106M	Cool Cool Toon
+COSMIC_SMASH	HDR-0176	Cosmic Smash
+CRAZYTAXI_DC	MK-51035	Crazy Taxi
+CRAZY_EXPO99	MK-51036	D2
+CVS.SPRO_SYS	T-1247M	Capcom vs. SNK - Millennium Fight 2000 Pro
+C_BLAST_DATA	T-15127N	Charge 'N Blast
+C_MISSION_DC	MK-51160	Confidential Mission
+D2SYSTEM____	MK-51036	D2
+DABITUK2_FAM	HDR-0167	Dabitsuku 2
+DABITUKU_FAM	HDR-0084	Dabitsuku - Derby-ba o Tsukurou!
+DAVEMIRRABMX	T-8120N	Dave Mirra Freestyle BMX
+DCGUILTY.DAT	T-2401M	Guilty Gear X
+DDEKA2DC.REC	HDR-0020	Dynamite Deka 2
+DDR2NDMX.SYS	T-9506M	Dance Dance Revolution 2nd Mix - Dreamcast Edition
+DDR_CLUB.SYS	T-9508M	Dance Dance Revolution - Club Version - Dreamcast Edition
+DEADLY_S.001	T-9501D-76	Deadly Skies
+DEADORALIVE2	T-3601N	Dead or Alive 2
+DEATHCROXSYS	T-2401N	Death Crimson OX
+DEEPFITE.000	T-17705N	Deep Fighter
+DEMORACER_00	T-15112N	Demolition Racer - No Exit
+DESPIRIA_000	T-14402M	deSPIRIA
+DIGICHAR.SYS	T-46301M	Di Gi Charat Fantasy
+DOA2DATA_JPN	T-3602M	Dead or Alive 2 (Japan)
+DORAEMON_002	T-41802M	Boku Doraemon
+DRACONUS.001	T-40203N	Draconus - Cult of the Wyrm
+DRAGONRIDERS	T-17720N	Dragon Riders - Chronicles of Pern
+DREAMCE1.CAL	610-7819	Dream Passport 3
+DRILLERE_M00	T-1402N	Mr. Driller
+DRILLERU_M00	T-1402N	Mr. Driller
+DUCATIDW.GAR	T-8113N	Ducati World - Racing Challenge
+DVINELUV.DAT	T-46502M	D+Vine [Luv]
+D_COP_PL.REC	MK-51013-50	Dynamite Cop (Europe)
+ESPIONAGE000	T-38804M	Espion-Age-nts
+ES_2001.FILE	T-45501M	Es
+EVATYPEE.DAT	T-35101M	Shin Seiki Evangelion - Typing E Keikaku
+EVE0_BF_._VM	T-39802M	Eve Zero Kanzenban - Ark of the Matter
+EW_LW_01.PLN	T-40401N	Tom Clancy's Rainbow Six with Eagle Watch Missions
+EW_RL_01.PLN	T-40401N	Tom Clancy's Rainbow Six with Eagle Watch Missions
+EXBOFSPD.001	T-22903D-50	Exhibition of Speed
+F.FURY_MOW01	T-3108M	Garou - Mark of the Wolves
+F1WGP4DC2CH0	T-3002D-50	F1 World Grand Prix II for Dreamcast (Europe)
+F1WGP4DC_CH0	MK-51030	F1 World Grand Prix
+FE776C~1_SRM	fe776	Fire Emblem 776
+FIGHTINGVPS2	HDR-0133	Fighting Vipers 2
+FROGGER2_DAT	T-40604N	Frogger 2 - Swampy's Revenge
+FUR_FIGHTERS	T-8107N	Fur Fighters
+F_FORCE2.000	T-36801N	Fighting Force 2
+F_GRIDE.0008	T-34201M	Frame Gride
+GAME010U._VM	MK-51011	Time Stalkers
+GAROU_MOW000	T-3108M	Garou - Mark of the Wolves
+GEKKANOKENSI	T-44305N	The Last Blade 2 - Heart of the Samurai
+GETBASS2DATA	HDR-0169	Get Bass 2
+GIANTGRAM_DC	HDR-0005	Giant Gram - Zen Nihon Pro Wres 2 in Nippon Budoukan
+GIANTGRM2000	HDR-0101	Giant Gram 2000 - Zen Nihon Pro Wres 3 Eikou no Yuushatachi
+GIGAWING2SAV	T-1222N	GigaWing 2
+GIGAWING2_SV	T-1239M	GigaWing 2 (Japan)
+GIGAWING_DAT	T-1209N	GigaWing
+GODZILLA_GEN	HDR-0004	Godzilla Generations
+GODZILLA_MAX	HDR-0047	Godzilla Generations - Maximum Impact
+GTA2DATA.SAV	T-42102N	Grand Theft Auto 2
+GUNBIRD2_DAT	T-1214N	Gunbird 2
+GUNDAMDX_SYS	T-13306M	Kidou Senshi Gundam - Renpou vs. Zeon & DX
+GUNDAM_PD_01	610-7160	Gundam Side Story 0079 - Rise from the Ashes - Premium Disc
+GUNDAM_US_01	T-13301N	Gundam Side Story 0079 - Rise from the Ashes
+GUNDAM___SYS	T-13306M	Kidou Senshi Gundam - Renpou vs. Zeon & DX
+GUNSPIKE_001	T-1219M	Gunspike
+G_MASTER_DAT	T-1212M	GaiaMaster - Kessen! Seiki-ou Densetsu
+HANACUL2.SYS	HDR-0046	Sakura Taisen - Hanagumi Taisen Columns 2
+HEAVYMTL.SYS	T-1223N	Heavy Metal - Geomatrix
+HOD2DC_E.SYS	MK-51002	The House of the Dead 2
+HOD2DC_U.SYS	MK-51002	The House of the Dead 2
+HOD2DC__.SYS	MK-51002	The House of the Dead 2
+HYLCASINO000	T-11008N	Hoyle Casino
+H_SWORDS.MIN	HDR-0124	Hundred Swords
+IKARUGA_DATA	T-38706M	Ikaruga
+INCOMING.001	T-12503N	Incoming
+ITANDF_E_000	T-9504D-76	ESPN International Track & Field (Europe)
+ITANDF_U_000	T-9509N	ESPN International Track & Field
+I_ACES_P.R01	T-15129N	Iron Aces
+I_SPY____000	T-41302N	Industrial Spy - Operation Espionage
+JETDREA2.006	T-41201M	Jet Coaster Dream 2
+JETGRIND_LAR	MK-51058	Jet Grind Radio
+JETGRIND_XLA	HDR-0078	Jet Set Radio (Japan)
+JETRADIO_SYS	HDR-0078	Jet Set Radio (Japan)
+JETSETDX_SYS	HDR-0128	De La Jet Set Radio
+JOJO_ADV_SYS	T-1206N	JoJo's Bizarre Adventure
+JULY0000_001	T-35401M	July
+KAENSEIBOSYS	T-42802M	Kaen Seibo - The Virgin on Megiddo
+KANIPAN__001	HDR-0021	Chou Hatsumei Boy Kanipan - Bousou Robot no Nazo!
+KAO_KANG.001	T-22903N	Kao the Kangaroo
+KOF2000_0000	T-47303M	The King of Fighters 2000
+KOF2001_0000	T-47304M	The King of Fighters 2001
+KOF2002_0000	T-47305M	The King of Fighters 2002
+KOF99EVO.SYS	T-3102M	The King of Fighters '99 - Evolution
+KOF_1999.DAT	T-3101N	The King of Fighters - Dream Match 1999
+KOF_EVOL.SYS	T-44302N	The King of Fighters - Evolution
+KONOHANA.DAT	T-9905M	Konohana - True Report
+LOVEHINA.SYS	HDR-0102	Love Hina - Totsuzen no Engage Happening
+LOVE_HI2.SYS	HDR-0139	Love Hina - Smile Again
+MACROSSM3.SV	T-21501M	Macross M3
+MAGFORCE_001	T-40208N	MagForce Racing
+MAGIC_6E.DAT	HDR-0116	Magic - The Gathering
+MARINE_F.SYS	MK-51096	Sega Marine Fishing
+MARIONET_001	T-2204M	Marionette Handler 2
+MARIONET_SYS	T-2201M	Marionette Handler
+MAXPOOL2.SYS	T-11002N	Maximum Pool
+MDK2SAVE.SAV	T-12502N	MDK2
+MEMO_OFF.DAT	T-19702M	Memories Off Complete
+MEM_OFF2.DAT	T-19707M	Memories Off 2nd
+MILKYSEA.DAT	T-19713M	Milky Season
+MIZUIRO__SYS	T-20114M	Mizuiro
+MKGOLD___SYS	T-9701N	Mortal Kombat Gold
+MSPACMMM.SYS	T-1404N	Ms. Pac-Man Maze Madness
+MSRSINGL.SAV	MK-51012	MSR - Metropolis Street Racer
+MTV_SK8BOARD	T-10004N	MTV Sports - Skateboarding featuring Andy Macdonald
+MVLVS.C2_SYS	T-1215M	Marvel vs. Capcom 2 - New Age of Heroes (Japan)
+MVLVSCAP_DAT	T-1202N	Marvel vs. Capcom - Clash of Super Heroes
+MVLVSCP2_SYS	T-1212N	Marvel vs. Capcom 2
+NADESICO.001	T-27901M	Kidou Senkan Nadesico - Nadesico the Mission
+NAKORURU_SYS	T-44702M	Nakoruru - Ano Hito kara no Okurimono
+NAMCOMUS.SYS	T-1403N	Namco Museum
+NBAHOOPZ_SYS	T-9709N	NBA Hoopz
+NCREATURESII	T-9504N	Nightmare Creatures II
+NEVER7DC.DLF	T-19703M	Never 7 - The End of Infinity
+NEXTTETRIS01	T-40214N	The Next Tetris - On-Line Edition
+NIJYUEI_.SYS	T-46505M	Nijuuei
+NISIKAZE.001	T-44502M	The Rhapsody of Zephyr
+N_TENNIS_DAT	T-1234M	Net de Tennis
+OOGA___BOOGA	MK-51140	Ooga Booga
+OUKA_DC__000	T-38704M	Ouka Houshin - Ouka Sakishi Toki
+OUTTRIGR.SYS	MK-51102	Outtrigger
+PBA_2001.001	pba_bowling_tour_2001	PBA Tour Bowling 2001
+PENWRD.00000	T-15105N	PenPen TriIcelon
+PIA3DATA_SYS	T-20110M	Pia Carrot e Youkoso!! 3
+PJUSTICE_SYS	T-1219N	Project Justice
+PLASMA_SWORD	T-1207N	Plasma Sword - Nightmare of Bilstein
+POD_MLTP.SYS	T-17713N	POD - Speedzone
+POWERJET.SYS	T-6806M	Power Jet Racing 2001
+POWER_SMASH2	HDR-0177	Power Smash 2 - Sega Professional Tennis
+POWSTONE_DAT	T-1201N	Power Stone
+PRIHOLI_.SYS	T-47105M	Princess Holiday - Korogaru Ringo Tei Sen'ya Ichiya
+PRIMAKE2.000	T-44801M	Princess Maker Collection
+PRISMATIC000	T-22002M	Prismaticallization
+PRISMHEART00	T-19711M	Prism Heart
+PROPARNA.SYS	prop_arena	Propeller Arena
+PSO_ba___SYS	MK-51193	Phantasy Star Online Ver. 2
+PSO______006	MK-51193	Phantasy Star Online Ver. 2
+PSO______007	MK-51193	Phantasy Star Online Ver. 2
+PSO______099	MK-51193	Phantasy Star Online Ver. 2
+PSO______2GC	MK-51193	Phantasy Star Online Ver. 2
+PSO______GCD	MK-51193	Phantasy Star Online Ver. 2
+PSY2DATA.RNK	T-9907M	Psyvariar 2 - The Will to Fabricate
+PSYCHIC_2012	T-31101N	Psychic Force 2012
+PULSE_UC.000	T-39001M	UnderCover AD2025 Kei
+PUYODA01.SYS	T-6601M	Puyo Puyo Da! Featuring Ellena System
+PUYOPUYO4SYS	HDR-0014	Puyo Puyoon
+PW_BOOKMARKS	T-31901N	Internet Browser V3.0 for Dreamcast
+PW_STARTPAGE	T-31901N	Internet Browser V3.0 for Dreamcast
+PZLBBL4FORDC	T-42301M	Puzzle Bobble 4
+PZ_FRONT.SAV	T-2102M	Panzer Front
+P_STONE2_DAT	T-1211N	Power Stone 2
+QUAKE3_APEHA	MK-51061	Quake III - Arena
+QUAKE3_ARENA	MK-51061	Quake III - Arena
+R6_FW_07.PLN	T-40401N	Tom Clancy's Rainbow Six with Eagle Watch Missions
+R6_LF_13.PLN	T-40401N	Tom Clancy's Rainbow Six with Eagle Watch Missions
+R6_SW_02.PLN	T-40401N	Tom Clancy's Rainbow Six with Eagle Watch Missions
+RADIRGY__SYS	T-47802M	Radirgy
+RAINBOW6.CMP	T-40401N	Tom Clancy's Rainbow Six with Eagle Watch Missions
+RAYBLADE_001	T-42201M	Seireiki Rayblade
+RAYMAN_J.SEB	T-17704N	Rayman 2 - The Great Escape
+REDLINER.SAV	T-15002M	Redline Racer
+RED_DOG__SYS	T-40215N	Red Dog - Superior Firepower
+REELFISH.SYS	T-44303N	Reel Fishing + Wild
+RENTA1GMF_VM	HDR-0074	Rent a Hero No. 1
+RENTA1___001	HDR-0074	Rent a Hero No. 1
+REVIVE___SYS	T-1301M	Revive... - Sosei
+REZ_________	HDR-0178	Rez
+RE_CV002.001	T-1204N	Resident Evil - Code - Veronica
+RE_CV004.001	T-1204N	Resident Evil - Code - Veronica
+RE_CV005.001	T-1204N	Resident Evil - Code - Veronica
+ROADSTER.001	T-22901N	Roadsters
+ROGUE_SP.CM2	T-40402N	Tom Clancy's Rainbow Six - Rogue Spear + Mission Pack - Urban Operations
+ROMANCER_DAT	T-1208N	Tech Romancer
+ROOMMATE_NVL	T-19502M	Roommate Novel - Satou Yuka
+ROYAL_RUMBLE	T-10005N	WWF Royal Rumble
+RUMBLER2.SYS	T-9717N	Ready 2 Rumble Boxing - Round 2
+RUNABOUU._VM	T-12511N	Super Runabout - San Francisco Edition
+RUN_DIM1.M01	T-46202M	Run=Dim as Black Soul
+R_COTTON.SCO	T-9901M	Rainbow Cotton
+SAKATOKU.C98	HDR-0126	Sakatsuku Tokudaigou - J.League Pro Soccer Club o Tsukurou!
+SAMBADE1.SYS	HDR-0063	Samba de Amigo (Japan)
+SAMBAEU1.SYS	MK-51092	Samba de Amigo
+SC5PART2_DAT	HDR-0190	Space Channel 5 Part 2
+SCALIBUR_MBD	T-1401N	Soulcalibur
+SCALIBUR_MBE	T-1401D-50	Soulcalibur (Europe)
+SCALIBUR_MBU	T-1401N	Soulcalibur
+SCOOTER__DAT	T-40219N	Razor Freestyle Scooter
+SEGACART.SYS	MK-51007	Flag to Flag
+SEGAGAGA.001	HDR-0083	SGGG - Segagaga
+SEGAKARA_DLD	610-7762	SegaKara for Dreamcast
+SEGANBA2KSET	MK-51004	NBA 2K
+SEGANFL2KSET	MK-51003	NFL 2K
+SEGATETRIS00	HDR-0073	Sega Tetris
+SEGA_NCAA2K2	MK-51176	NCAA College Football 2K2 - Road to the Rose Bowl
+SEGA_NFL_2K1	MK-51062	NFL 2K1
+SEGA_NFL_2K2	MK-51168	NFL 2K2
+SGANHL2K2M00	MK-51182	NHL 2K2
+SHENMUE1_000	MK-51059	Shenmue
+SIKIGAMI2DAT	T-47701M	Shikigami no Shiro II
+SILENT01.DAT	T-9507N	Silent Scope
+SKRSHOW1.SYS	HDR-0057	Oogami Ichirou Funtouki - Sakura Taisen Kayou Show Beni Tokage yori
+SLREAVER.001	T-36802N	Legacy of Kain - Soul Reaver
+SMASH_01.CFG	MK-51146	Sega Smash Pack - Volume 1
+SNOCROSS_CFG	T-40207N	SnoCross Championship Racing
+SNOWSURF.SYS	MK-51010-50	Snow Surfers
+SO-OMEGA_001	T-41704N	Spec Ops II - Omega Squad
+SONICADV_H04	MK-51000	Sonic Adventure
+SONICADV_INT	MK-51000	Sonic Adventure
+SONICADV_SYS	HDR-0001	Sonic Adventure (Japan)
+SONICSHUFFLE	MK-51060	Sonic Shuffle
+SORCER-7S000	T-9102M	Sorcerian - Shichisei Mahou no Shito
+SOULFIGH_001	T-41401N	Soul Fighter
+SP1_LAND.001	MK-51146	Sega Smash Pack - Volume 1
+SP1_PHAN.001	MK-51146	Sega Smash Pack - Volume 1
+SP1_SONI.001	MK-51146	Sega Smash Pack - Volume 1
+SP1_TOKI.001	MK-51146	Sega Smash Pack - Volume 1
+SPACERACE001	T-15116N	Looney Tunes - Space Race
+SPAWNL0U.A01	T-1216N	Spawn - In the Demon's Hand
+SPAWNNGM.701	T-1216N	Spawn - In the Demon's Hand
+SPAWNTDH.SYS	T-1216N	Spawn - In the Demon's Hand
+SPIDRMAN.DAT	T-13008N	Spider-Man
+SPRT_JAM_DAT	T-44304N	Sports Jam
+SP_HERO_.DAT	T-20601M	Tokusatsu Bouken Katsugeki Super Hero Retsuden
+SP_RALLY.SYS	T-8116N	South Park Rally
+SSCOPE01.DAT	T-9513M	Silent Scope (Japan)
+SSF2X___.SYS	T-1236M	Super Street Fighter II X for Matching Service
+SSHUFFLE.DAT	MK-51060	Sonic Shuffle
+STARSEEK.SYS	T-46701M	Doki Doki Idol Star Seeker Remix
+STF3_D_I.DAT	T-1210N	Street Fighter III - Double Impact
+STFZERO3.SYS	T-1203M	Street Fighter Zero 3 - Saikyo-ryu Dojo
+STG2SVDT_001	T-1204M	Star Gladiator 2 - Nightmare of Bilstein
+STUNTGP1.SAV	T-22904D-50	Stunt GP
+SUNRISE_EIYU	T-41101M	Sunrise Eiyuutan
+SURFROCK.SYS	T-40216N	Surf Rocket Racers
+SWDEMOLI.TIO	T-23003N	Star Wars - Demolition
+SWEP1JPB.SAV	T-23002N	Star Wars - Episode I - Jedi Power Battles
+SWIRL_HS.SYS	sega_swirl	Sega Swirl
+SW_EP1_RACER	T-23001N	Star Wars - Episode I - Racer
+SYDNEY2K_SAV	T-36808N	Sydney 2000
+TDVRALLY_GAM	T-15110N	Test Drive V-Rally
+TEE_OFF_.SYS	T-8108N	Tee Off
+TENNIS_2K2__	MK-51186	Tennis 2K2
+TEN_TAMA.DLF	T-19710M	Tentama - 1st Sunny Side
+TESTDRIV6_00	T-15102N	Test Drive 6
+THENBA2NIGHT	T-9503N	ESPN NBA 2Night
+THENOMADSOUL	T-36807N	Omikron - The Nomad Soul
+TOD_DC_E.SYS	MK-51144	The Typing of the Dead
+TOD_DC__.SYS	HDR-0067	The Typing of the Dead (Japan)
+TOPPARAU._VM	MK-51011	Time Stalkers
+TRMR_KPC.DAT	T-41901N	KISS Psycho Circus - The Nightmare Child
+TSUYU4U_._VM	MK-51011	Time Stalkers
+TXRACER02GF0	T-40211N	Tokyo Xtreme Racer 2
+UNREALTO.SYS	T-15125N	Unreal Tournament
+VAMPIRE_.SYS	T-1235M	Vampire Chronicle for Matching Service
+VCSEGANBA2K1	MK-51063	NBA 2K1
+VCSEGANBA2K2	MK-51178	NBA 2K2
+VERMILION_01	T-5302M	Vermilion Desert
+VF3TB0000000	MK-51001	Virtua Fighter 3tb
+VIRTUATENNIS	MK-51054	Virtua Tennis
+VIRTUA_COP_2	HDR-0061	Virtua Cop 2
+VMUTOOL__OPT	MK-51193	Phantasy Star Online Ver. 2
+VNISHNPT.SYS	T-8110N	Vanishing Point
+VS.SNKMF_SYS	T-1218N	Capcom vs. SNK
+V_SHENMUE156	MK-51059	Shenmue
+V_TENNIS2___	MK-51186-50	Virtua Tennis 2 - Sega Professional Tennis (Europe)
+WDWORLDQ_MRT	T-36804N	Walt Disney World Quest - Magical Racing Tour
+WETRIXPLS_HS	T-8111N	Wetrix+
+WMETAL__.001	T-42101N	Wild Metal
+WMYSTERY.001	T-39501M	Web Mystery - Yochimu o Miru Neko
+WN2PLUTO.GAM	T-5303M	World Neverland 2 Plus - The Waktic Republic of Pluto
+WSBB2K1__DAT	MK-51055	World Series Baseball 2K1
+XTREMESP.SYS	T-15126N	Xtreme Sports
+ZUSARVASAR00	T-43301M	Zusar Vasar
+_HIDDEN__000	T-40502N	Hidden & Dangerous
+_VRALLY2_GAM	T-15105D-50	V-Rally 2 - Expert Edition (Europe)
+BANGAIO_DAT	T-40217N	Bangai-O
+CHU_CHU_RCT	HDR-0039	Chu-Chu Rocket!
+HYDRO___SYS	T-9702N	Hydro Thunder
+POWER_SMASH	HDR-0113	Power Smash - Sega Professional Tennis
+WWP_DC_SAVE	T-22904N	Worms World Party
+wsbb_2k2_	MK-51152	World Series Baseball 2K2
+GTA2.SAV	T-42102N	Grand Theft Auto 2
+SAMP_LCD	MK-51000	Sonic Adventure
+FOF_SYS	feet_of_fury	Feet of Fury
+RSOUND	T-30001M	Real Sound - Kaze no Regret
+Extra	bios_backgrounds	BIOS Backgrounds
+PSOV2	MK-51193	Phantasy Star Online Ver. 2
+Name	bios_backgrounds	BIOS Backgrounds
+PSO2	MK-51193	Phantasy Star Online Ver. 2
+MAX	T-11002N	Maximum Pool
+PSO______01?	MK-51100	Phantasy Star Online
+PSO______02?	MK-51100	Phantasy Star Online
+PSO______03?	MK-51100	Phantasy Star Online
+SONICADV_V1?	MK-51000	Sonic Adventure
+SUPER_RB.SY?	T-12511N	Super Runabout - San Francisco Edition
+ASUKA____0??	HDR-0187	Fushigi no Dungeon - Fuurai no Shiren Gaiden - Onna Kenshi Asuka Kenzan!
+BLUESTIN.0??	T-13001N	Blue Stinger
+BMADDATA.0??	T-20101M	Black-Matrix Advanced
+CD_DESTINY??	T-44405M	Card of Destiny - Hikari to Yami no Tougousha
+COASTER1_0??	T-15128N	Coaster Works
+CPAL2000.0??	T-12504N	Caesars Palace 2000 - Millennium Gold Edition
+D2_PHOTO_0??	MK-51036	D2
+D2_______0??	MK-51036	D2
+DINO____.0??	T-1217N	Dino Crisis
+DRAGONSB.0??	T-12503D-50	Dragons Blood
+EGG_DATA.0??	T-41601N	Elemental Gimmick Gear
+ELDORADO.D??	T-1223M	Eldorado Gate Dai-1-kan
+EVILDEAD.0??	T-10003N	Evil Dead - Hail to the King
+EVO2_DAT.0??	T-17711N	Evolution 2 - Far Off Promise
+EVO_DATA.0??	T-17706N	Evolution - The World of Sacred Device
+GAUNTLET.0??	T-9710N	Gauntlet Legends
+GRANDIA2_0??	T-17716N	Grandia II
+GRINCHED.0??	T-9512N	The Grinch
+HANA2PZL_0??	HDR-0046	Sakura Taisen - Hanagumi Taisen Columns 2
+JETGRIND_S??	MK-51058	Jet Grind Radio
+LANGMILL.0??	T-2501M	Langrisser Millennium
+LODOSS__.0??	T-40218N	Record of Lodoss War
+MAKEN__X.0??	MK-51050	Maken X
+MARSMATRIX??	T-1221N	Mars Matrix
+RINGFILE.0??	T-15122N	The Ring - Terror's Realm
+SAKATOK2.A??	HDR-0183	Sakatsuku Tokudaigou 2 - J.League Pro Soccer Club o Tsukurou!
+SHIYOUY2.S??	T-44501M	Golf Shiyou yo 2 - Aratanaru Chousen
+SHUTOKOUB0??	T-40202N	Tokyo Xtreme Racer
+SLAVEZERO.??	T-15106N	Slave Zero
+SONICADV_0??	MK-51000	Sonic Adventure
+SONICADV_5??	MK-51000	Sonic Adventure
+SP1_SHIN.0??	MK-51146	Sega Smash Pack - Volume 1
+SPACECH5_0??	MK-51051	Space Channel 5
+STARLANCER??	T-40209N	StarLancer
+STF3_3RD.S??	T-1213N	Street Fighter III - 3rd Strike
+TIME_STK.0??	MK-51011	Time Stalkers
+TOKYOBUS.0??	T-35402M	Tokyo Bus Guide
+TRICKSTY.0??	T-8102N	TrickStyle
+TRI_CRI__0??	T-9104M	Tricolore Crise
+V8SECOND.0??	T-13002N	Vigilante 8 - 2nd Offense
+_ALONE4_.0??	T-15117N	Alone in the Dark - The New Nightmare
+4X4__EVO.???	T-41903N	4x4 Evo
+90MINUTE.???	MK-51190-50	90 Minutes - Sega Championship Football
+ADV_DAI1.???	HDR-0158	Advanced Daisenryaku 2001
+AERODANI.???	T-6807M	Aero Dancing i
+AEROWIN2.???	T-40210N	AeroWings 2 - Airstrike
+AERO_ISD.???	T-6809M	Aero Dancing i - Jikai Saku made Matemasen
+AIRFORCE.???	T-9501N	AirForce Delta
+AONODATA_???	HDR-0075	Ao no 6-gou - Saigetsu Hito o Matazu - Time and Tide
+ARCADIA_E???	MK-51052-50	Skies of Arcadia (Europe)
+BALDREXE_???	T-47110M	Baldr Force EXE
+BANGBANG.???	T-44102N	Bang! Gunship Elite
+BIOHAZRD3???	T-1222M	Biohazard 3 - Last Escape
+BIO_CVCE.???	T-1240M	Biohazard - Code - Veronica - Kanzenban
+BLTZ2001.???	T-9712N	NFL Blitz 2001
+CARRIER__???	T-5701N	Carrier
+CHU_CHU__???	HDR-0039	Chu-Chu Rocket!
+CONFLICT.???	T-17721N	Conflict Zone
+CVS.S2___???	T-1249M	Capcom vs. SNK 2 - Millionaire Fighting 2001
+C_TAXI02.???	MK-51136	Crazy Taxi 2
+DAYTONA__???	MK-51037	Daytona USA
+DINOSAUR.???	T-17717N	Disney's Dinosaur
+DONALD_Q.???	T-17719N	Disney's Donald Duck - Goin' Quackers
+DREAMSOC_???	MK-51095-05	UEFA Dream Soccer
+D_COP_US.???	MK-51013	Dynamite Cop!
+E.ARCADIA???	HDR-0076	Eternal Arcadia
+ECCODOTF.???	MK-51033	Ecco the Dolphin - Defender of the Future
+ECWANARC.???	T-8114N	ECW Anarchy Rulz
+ECWHARDR.???	T-8112N	ECW Hardcore Revolution
+EVILTWIN.???	T-46605D-80	Evil Twin - Cyprien's Chronicles
+EXPENDAB.???	T-15104N	Expendable
+EXTREMES.???	MK-51081-50	Sega Extreme Sports (Europe)
+F355DATA.???	HDR-0100	F355 Challenge
+FIREPROD.???	T-18804M	Fire Pro Wrestling D
+FLOIGAN_.???	MK-51114	Floigan Bros. - Episode 1
+GIHREN___???	T-13305M	Kidou Senshi Gundam - Gihren no Yabou - Zeon no Keifu
+GUNDAMBO.???	T-13304M	Gundam Battle Online
+GUNDAM_SS???	T-13301M	Gundam Side Story 0079 - Rise from the Ashes (Japan)
+HALFLIFE.???	halflife	Half-Life
+HARDCORE.???	T-13701N	TNN Motorsports Hardcore Heat
+HIGHCHA02???	T-17724D-50	Tokyo Highway Challenge 2
+H_HUNTER.???	MK-51041-50	Headhunter
+ILLBLEED.???	T-46001N	Illbleed
+IRONACES.???	T-15129N	Iron Aces
+JETSET___???	HDR-0128	De La Jet Set Radio
+JMSX2000_???	T-8104N	Jeremy McGrath Supercross 2000
+KANON___.???	T-20105M	Kanon
+LEMANS24.???	T-15111D-50	Le Mans 24 Hours (Europe)
+MAXSTEEL.???	T-41402N	Max Steel - Covert Missions
+MHPROBMX.???	T-13005N	Mat Hoffman's Pro BMX
+MJUSTICE_???	T-1221M	Moero! Justice Gakuen
+MONACOGP.???	T-17701N	Monaco Grand Prix
+MSRGHOST.???	MK-51012	MSR - Metropolis Street Racer
+NBAONNBC.???	T-9706N	NBA Showtime - NBA on NBC
+PASSPORT.???	610-7819	Dream Passport 3
+PRINCELV.???	T-41405N	Prince of Persia - Arabian Nights
+PUYOFEVER???	HDR-0216	Puyo Puyo Fever
+R2RUMBLE.???	T-9704N	Ready 2 Rumble Boxing
+RAYMAN_2.???	T-17704N	Rayman 2 - The Great Escape
+RESEVIL2.???	T-1205N	Resident Evil 2
+RESEVIL3.???	T-1220N	Resident Evil 3 - Nemesis
+REVOLTDC.???	T-8109N	Re-Volt
+RE_CV000.???	T-1204N	Resident Evil - Code - Veronica
+RE_CV001.???	T-1204N	Resident Evil - Code - Veronica
+RTYCOON2.???	T-41902N	Railroad Tycoon II
+RUNEDATA_???	T-40001M	Rune Caster
+RUSH2049.???	T-9707N	San Francisco Rush 2049
+R_RIDERS.???	MK-51010	Rippin' Riders Snowboarding
+S.ARCADIA???	MK-51052	Skies of Arcadia
+SAKURA_1.???	HDR-0089	Sakura Taisen
+SAKURA_2.???	HDR-0082	Sakura Taisen 2 - Kimi, Shinitamou Koto Nakare
+SAKURA_3.???	HDR-0147	Sakura Taisen 3 - Paris wa Moeteiru ka
+SAKURA_4.???	HDR-0191	Sakura Taisen 4 - Koi seyo Otome
+SAMBAUS1.???	MK-51092	Samba de Amigo
+SAMBAV2K.???	HDR-0131	Samba de Amigo Ver. 2000
+SEGAGT__.???	MK-51053	Sega GT
+SEGANHL2K???	MK-51025	NHL 2K
+SFALPHA3.???	T-1203N	Street Fighter Alpha 3
+SFORTUNE.???	T-40212N	Soldier of Fortune
+SGRALLY2I???	MK-51019	Sega Rally 2
+SG_RALLY2???	HDR-0010	Sega Rally 2 (Japan)
+SHADOMAN.???	T-8106N	Shadow Man
+SHUTOKOU2???	T-30803M	Shutokou Battle 2
+SONIC2___???	MK-51117	Sonic Adventure 2
+SPEEDDEV.???	T-17702N	Speed Devils
+SPEEDONL.???	T-17718N	Speed Devils - Online Racing
+SPMAGNEO.???	T-40206N	Super Magnetic Neo
+SRWALPHA.???	T-20602M	Super Robot Taisen Alpha
+SSRACING.???	HDR-0013	Super Speed Racing
+STRIKER__???	T-15111N	Striker Pro 2000
+STUPIDIN_???	T-17708N	Stupid Invaders
+SURFING1.???	T-41403N	Championship Surfer
+SW.3_DDL.???	HDR-0147	Sakura Taisen 3 - Paris wa Moeteiru ka
+TANTEIDSH???	T-44403M	Tantei Shinshi Dash!
+TDLEMANS.???	T-15123N	Test Drive Le Mans
+TOMBCHRN.???	T-36812N	Tomb Raider Chronicles
+TOMBRAID.???	T-36806N	Tomb Raider - The Last Revelation
+TONYHAWK.???	T-40205N	Tony Hawk's Pro Skater
+TONYHWK2.???	T-13006N	Tony Hawk's Pro Skater 2
+TOYS2DAT.???	T-13003N	Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue!
+TOY_COMM.???	MK-51020	Toy Commander
+ULTIMATE.???	T-40204N	Ultimate Fighting Championship
+UR_CHAOS.???	T-36810N	Urban Chaos
+U_DEFEAT.???	T-46704M	Under Defeat
+VERONICA.???	T-1207M	Biohazard - Code - Veronica (Japan)
+VOORATAN.???	T-13004N	Cyber Troopers - Virtual-On - Oratorio Tangram
+VS2_DATA_???	MK-51028	Virtua Striker 2
+V_ATHL2K.???	HDR-0081	Virtua Athlete 2K
+WACKYRUS.???	T-15113N	Wacky Races
+WWFATUDE.???	T-8103N	WWF Attitude
+ZEROGNR2.???	T-20401M	Zero Gunner 2
+ZOMBIE_E_???	MK-51038	Zombie Revenge
+ZOMBIE_U_???	MK-51038	Zombie Revenge
+_SILVER_.???	T-15108N	Silver
+TOY_COMM.*	MK-51020	Toy Commander
