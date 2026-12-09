@@ -3,8 +3,8 @@
 Generate dcsavedb.txt, the VMU save file name -> Saves DB game index. The
 update-pack workflow runs it on apollo-saves' DC/ and ships the result in the
 PS3, PS4 and Vita update packs, where the apps use it to group Dreamcast saves
-by game when they share them on the LAN. apollo-dc has a copy of this script,
-and builds the same index into the app (its data/dcsavedb.txt).
+by game when they share them on the LAN. apollo-dc's build runs it too, and
+builds the same index into the app.
 
 A VMU save's file name doesn't say which game it belongs to (SAKURA_3.SYS,
 SW.3_DDL.001, ... are all Sakura Wars 3), but every Saves DB entry records the
