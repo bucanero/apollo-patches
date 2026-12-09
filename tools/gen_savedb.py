@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
 """
-Generate dcsavedb.txt, the VMU save file name -> Saves DB game index. The
-update-pack workflow runs it on apollo-saves' DC/ and ships the result in the
-PS3, PS4 and Vita update packs, where the apps use it to group Dreamcast saves
-by game when they share them on the LAN. apollo-dc's build runs it too, and
-builds the same index into the app.
+Generate dcsavedb.txt, the VMU save file name -> Saves DB game index, from
+apollo-saves' DC/. It is committed (like dctitleid.txt), so builds can use it
+without apollo-saves: apollo-dc builds it into the app. The update-pack workflow
+regenerates it and ships it in the PS3, PS4 and Vita update packs, where the
+apps use it to group Dreamcast saves by game when they share them on the LAN;
+check-dc-savedb.yml fails when the committed copy is out of date. To update it,
+from apollo-patches, with apollo-saves next to it:
+
+    python3 tools/gen_savedb.py ../apollo-saves dcsavedb.txt --extra tools/dcsavedb-extra.txt
 
 A VMU save's file name doesn't say which game it belongs to (SAKURA_3.SYS,
 SW.3_DDL.001, ... are all Sakura Wars 3), but every Saves DB entry records the
@@ -45,7 +49,7 @@ A few names are recorded with a '.' for the VMU name's padding (HYDRO___SYS.
 for HYDRO___SYS): a 12-character name ending in '.' loses it.
 
 Names apollo-saves has no save of can be added by hand in an extras file
-(apollo-patches' dcsavedb-extra.txt): PATTERN <TAB> GAME_ID lines, '#'
+(tools/dcsavedb-extra.txt): PATTERN <TAB> GAME_ID lines, '#'
 comments. They come first in the output, so they win over everything else.
 
 Usage: gen_savedb.py <apollo-saves dir> [output file] [--extra <file>]

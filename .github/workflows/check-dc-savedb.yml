@@ -1,0 +1,51 @@
+name: Check DC Saves DB index
+
+# dcsavedb.txt (Dreamcast VMU file name -> Saves DB game) is generated from
+# apollo-saves' DC/ save lists plus tools/dcsavedb-extra.txt, and committed so
+# apps and builds can use it without apollo-saves (apollo-dc builds it in).
+# This fails when the committed copy no longer matches. To fix it, with
+# apollo-saves next to apollo-patches, run and commit:
+#
+#   python3 tools/gen_savedb.py ../apollo-saves dcsavedb.txt --extra tools/dcsavedb-extra.txt
+#
+# apollo-saves changes on its own, so this also runs on demand, to check the
+# committed copy after a Saves DB sync.
+
+on:
+  push:
+    paths:
+      - 'dcsavedb.txt'
+      - 'tools/gen_savedb.py'
+      - 'tools/dcsavedb-extra.txt'
+      - '.github/workflows/check-dc-savedb.yml'
+  pull_request:
+    paths:
+      - 'dcsavedb.txt'
+      - 'tools/gen_savedb.py'
+      - 'tools/dcsavedb-extra.txt'
+      - '.github/workflows/check-dc-savedb.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Checkout apollo-saves (DC only)
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/bucanero/apollo-saves .apollo-saves
+          git -C .apollo-saves sparse-checkout set DC
+
+      - name: Rebuild the index
+        run: python3 tools/gen_savedb.py .apollo-saves dcsavedb.txt --extra tools/dcsavedb-extra.txt
+
+      - name: Compare with the committed copy
+        run: |
+          if ! git diff --exit-code -- dcsavedb.txt; then
+            echo "::error file=dcsavedb.txt::dcsavedb.txt is out of date. Run 'python3 tools/gen_savedb.py ../apollo-saves dcsavedb.txt --extra tools/dcsavedb-extra.txt' and commit the result."
+            exit 1
+          fi
