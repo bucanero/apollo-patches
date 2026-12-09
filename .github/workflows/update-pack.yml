@@ -3,6 +3,9 @@ name: Build update packs and site
 # Everything published to GitHub Pages is built here from the patches as
 # pushed; nothing generated is committed, except dctitleid.txt (see
 # check-dc-catalog.yml, which keeps the committed copy in step with DC/).
+# dcsavedb.txt (Dreamcast VMU file name -> Saves DB game) is generated here
+# from apollo-saves' DC/ (tools/gen_savedb.py) plus the hand-kept
+# dcsavedb-extra.txt, and not committed.
 #
 #   <PLATFORM>/apollo-*-update.zip   what the console apps download
 #                                    (ONLINE_PATCH_URL in each app); these
@@ -47,6 +50,17 @@ jobs:
       - name: Build DC title catalog
         run: python3 tools/build-dc-catalog.py DC dctitleid.txt
 
+      # dcsavedb.txt maps Dreamcast VMU file names to Saves DB games (disc IDs),
+      # from apollo-saves' DC/ save lists. The PS3, PS4 and Vita packs ship it:
+      # the apps group DC saves by game with it when they share saves on the LAN.
+      - name: Checkout apollo-saves (DC only)
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/bucanero/apollo-saves .apollo-saves
+          git -C .apollo-saves sparse-checkout set DC
+
+      - name: Build DC Saves DB index
+        run: python3 tools/gen_savedb.py .apollo-saves dcsavedb.txt --extra dcsavedb-extra.txt
+
       - name: Create PS3 update file
         run: |
           mkdir -p _site/PS3
@@ -61,7 +75,7 @@ jobs:
           cd ../DC
           zip -9 ../_site/PS3/apollo-ps3-update.zip *.*
           cd ..
-          zip -9 _site/PS3/apollo-ps3-update.zip dctitleid.txt
+          zip -9 _site/PS3/apollo-ps3-update.zip dctitleid.txt dcsavedb.txt
           zip -9 -r _site/PS3/apollo-ps3-update.zip python/
 
       - name: Create PS4 update file
@@ -78,7 +92,7 @@ jobs:
           cd ../DC
           zip -9 ../_site/PS4/apollo-ps4-update.zip *.*
           cd ..
-          zip -9 _site/PS4/apollo-ps4-update.zip dctitleid.txt
+          zip -9 _site/PS4/apollo-ps4-update.zip dctitleid.txt dcsavedb.txt
           zip -9 -r _site/PS4/apollo-ps4-update.zip python/
 
       # PS2 and PS1 save patches (no DC saves), with the python/ scripts.
@@ -129,7 +143,7 @@ jobs:
           cd ../DC
           zip -9 ../_site/PSV/apollo-vita-update.zip *.*
           cd ..
-          zip -9 _site/PSV/apollo-vita-update.zip dctitleid.txt
+          zip -9 _site/PSV/apollo-vita-update.zip dctitleid.txt dcsavedb.txt
           zip -9 -r _site/PSV/apollo-vita-update.zip python/
 
       - name: Build patch index and pages

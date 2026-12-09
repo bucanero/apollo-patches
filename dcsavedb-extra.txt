@@ -1,0 +1,11 @@
+# Dreamcast VMU file names apollo-saves has no save of, with their Saves DB game.
+# tools/gen_savedb.py puts these first in dcsavedb.txt (the first match wins).
+# PATTERN <TAB> GAME_ID (a game in apollo-saves' DC/games.txt); '*' and '?' work.
+# When apollo-saves gets a save with one of these names, its line can go.
+
+# Phantasy Star Online Ver. 2 system file (VMS header: PSOV2/MAIN_DATA).
+# PSO Ver. 1 (MK-51100) uses the same name, so this line tags its system file
+# as Ver. 2 too; without it the shared name would match nothing.
+PSO______SYS	MK-51193
+# Test Drive V-Rally: TDVRALLY_GAM (config) and TDVRALLY_T00 (a track file)
+TDVRALLY_???	T-15110N
