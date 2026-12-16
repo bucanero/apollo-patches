@@ -1,8 +1,15 @@
 ;CUSA01633
 ;PS4 Final Fantasy XV
 ;source: hackinformer/web.save-editor & themaximum.com.br
+;decryption by Bucanero
 
-:*
+:gameplay0.save
+
+[python:Decrypt gameplay0.save (Required)]
+import ffxv
+
+ffxv.ffxv_crypt(ffxv.DECRYPT, savedata)
+
 [INFO:Untested - Make sure to backup your save data first]
 [Add Glaive to the party – does not appear in Lucis past, future untested. No buddy character created)]
 ;Name appears on party screen
@@ -127,3 +134,22 @@ AEE40301 00000000
 28000008 00000063
 
 ;ViCodin10 | Skiller | NeroTek
+
+
+[python:Encrypt gameplay0.save (Required)]
+import ffxv
+
+ffxv.ffxv_crypt(ffxv.ENCRYPT, savedata)
+
+
+:universal_data.save
+
+[python:Decrypt universal_data.save (Required)]
+import ffxv
+
+ffxv.ffxv_crypt(ffxv.DECRYPT, savedata)
+
+[python:Encrypt universal_data.save (Required)]
+import ffxv
+
+ffxv.ffxv_crypt(ffxv.ENCRYPT, savedata)
