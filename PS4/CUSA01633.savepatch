@@ -1,6 +1,7 @@
 ;CUSA01633
 ;PS4 Final Fantasy XV
 ;source: hackinformer/web.save-editor & themaximum.com.br
+;ViCodin10 | Skiller | NeroTek
 ;decryption by Bucanero
 
 :gameplay0.save
@@ -133,7 +134,6 @@ ffxv.ffxv_crypt(ffxv.DECRYPT, savedata)
 AEE40301 00000000
 28000008 00000063
 
-;ViCodin10 | Skiller | NeroTek
 
 
 [python:Encrypt gameplay0.save (Required)]
@@ -144,12 +144,12 @@ ffxv.ffxv_crypt(ffxv.ENCRYPT, savedata)
 
 :universal_data.save
 
-[python:Decrypt universal_data.save (Required)]
-import ffxv
+;[python:Decrypt universal_data.save (Required)]
+;import ffxv
+;
+;ffxv.ffxv_crypt(ffxv.DECRYPT, savedata)
 
-ffxv.ffxv_crypt(ffxv.DECRYPT, savedata)
-
-[python:Encrypt universal_data.save (Required)]
-import ffxv
-
-ffxv.ffxv_crypt(ffxv.ENCRYPT, savedata)
+;[python:Encrypt universal_data.save (Required)]
+;import ffxv
+;
+;ffxv.ffxv_crypt(ffxv.ENCRYPT, savedata)
