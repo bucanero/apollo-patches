@@ -1,0 +1,23 @@
+; BLJM61225
+; DYNASTY WARRIORS 8: Empires / Shin Sangoku Musou 7 Empires
+; decryption by Bucanero, based on https://github.com/bucanero/apollo-ps3/issues/227
+
+:APP.BIN
+
+[python:Decrypt APP.BIN (Required)]
+import dw8
+
+dw8.dw8_crypt(dw8.DECRYPT, savedata, dw8.DW8E)
+
+
+[Group:Encrypt Data]
+
+[python:Update Checksum for APP.BIN (Required)]
+import dw8
+
+dw8.dw8_fix_checksum(savedata, dw8.DW8E)
+
+[python:Encrypt APP.BIN (Required)]
+import dw8
+
+dw8.dw8_crypt(dw8.ENCRYPT, savedata, dw8.DW8E, False)
