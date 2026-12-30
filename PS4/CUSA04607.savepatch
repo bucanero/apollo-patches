@@ -1,0 +1,30 @@
+; CUSA04607
+; Batman: Return to Arkham - Arkham Asylum
+; unpack by Bucanero
+
+:ue4savegame.ps4.sav
+
+[python:Unpack Save (Required)]
+import batman_aa
+
+savedata = batman_aa.unpack(savedata)
+
+
+; Cheats apply to the unpacked data. Values are big-endian ([BE:] prefix)
+; Unpacked layout: u32 size1 | u32 size2 | block 1 (at 0x08) | block 2
+
+[BE:Unlock All Character Bios]
+94000000 00000108
+4A000000 00000001
+402A0004 00000000
+
+[BE:Unlock All Character Trophies]
+94000000 0000005C
+4A000000 00000001
+40140004 00000000
+
+
+[python:Pack Save (Required)]
+import batman_aa
+
+savedata = batman_aa.pack(savedata)

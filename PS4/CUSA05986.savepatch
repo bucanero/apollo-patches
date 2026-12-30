@@ -1,0 +1,29 @@
+; CUSA05986
+; Need for Speed Payback
+; decrypt by Bucanero
+
+:memory.dat
+
+[python:Decrypt memory.dat (Required)]
+import nfss
+
+nfss.nfss_decrypt(savedata, nfss.PAYBACK)
+
+
+; Cheats apply to the decrypted data (starts at 0x20, little-endian).
+; They must not change its size: insert/delete codes won't work.
+;
+; [example]
+; cheats go here
+;
+
+
+[python:Update MD5 for memory.dat (Required)]
+import nfss
+
+nfss.nfss_fix_md5(savedata)
+
+[python:Encrypt memory.dat (Required)]
+import nfss
+
+nfss.nfss_encrypt(savedata, nfss.PAYBACK)

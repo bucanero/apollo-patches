@@ -1,0 +1,12 @@
+; CUSA19412
+; Curse of the Dead Gods
+;
+; .ob saves: CRC32 (zlib) over 0x10..EOF, stored as u32 LE at 0x0C
+
+:*.ob
+
+[Fix CRC32 (Required)]
+set range:0x10,eof
+set [crc]:crc32
+set [crc]:endian_swap
+write at 0x0C:[crc]

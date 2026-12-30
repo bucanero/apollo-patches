@@ -1,0 +1,15 @@
+; CUSA03195
+; Kitten Squad
+; checksum by Bucanero
+;
+; .sav files: inverted CRC32 over 0x00..EOF-4, stored as u32 LE in the last 4 bytes
+
+:*.sav
+
+[Update CRC32 (Required)]
+set pointer:eof-3
+set range:0x0000,pointer
+set [crc]:crc32
+set [crc]:xor:FFFFFFFF
+set [crc]:endian_swap
+write next (0):[crc]
