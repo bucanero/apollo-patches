@@ -1,0 +1,65 @@
+; CUSA04493
+; Prey (2017)
+; decrypt by Bucanero, based on https://github.com/Shere-Khan510/prey-save-editor
+
+; Cheats apply to the unpacked data (CryEngine binary XML, little-endian).
+; They must not change its size: insert/delete codes won't work.
+
+:save.csf
+
+[python:Decrypt save.csf (Required)]
+import prey
+
+savedata = prey.prey_unpack(savedata)
+
+
+;
+; [example]
+; cheats go here
+;
+
+
+[python:Encrypt save.csf (Required)]
+import prey
+
+savedata = prey.prey_pack(savedata)
+
+
+:*.level
+
+[python:Decrypt level file (Required)]
+import prey
+
+savedata = prey.prey_unpack(savedata)
+
+
+;
+; [example]
+; cheats go here
+;
+
+
+[python:Encrypt level file (Required)]
+import prey
+
+savedata = prey.prey_pack(savedata)
+
+
+:save.meta
+
+[python:Decrypt save.meta (Required)]
+import prey
+
+savedata = prey.prey_decrypt_meta(savedata)
+
+
+;
+; [example]
+; cheats go here
+;
+
+
+[python:Encrypt save.meta (Required)]
+import prey
+
+savedata = prey.prey_encrypt_meta(savedata)
