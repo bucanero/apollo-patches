@@ -1,6 +1,7 @@
 ; CUSA05088
 ; Dragon Ball Z Xenoverse 2
 ; BSD script by Bucanero
+; collabo.DAT python script by brotherguns5624
 
 :SDATA*.DAT
 
@@ -66,3 +67,22 @@ set pointer:EOF+1
 set range:0x0020,pointer
 set [hash]:MD5
 write at 0x0010:[hash]
+
+
+:collabo.DAT
+
+[python:Decrypt collabo.DAT (Required)]
+import xenoverse2
+
+savedata = xenoverse2.collabo_decrypt(savedata)
+
+
+;
+; cheat codes should go here
+;
+
+
+[python:Encrypt collabo.DAT (Required)]
+import xenoverse2
+
+savedata = xenoverse2.collabo_encrypt(savedata)
