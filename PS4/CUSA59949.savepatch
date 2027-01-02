@@ -1,0 +1,28 @@
+; CUSA59949
+; GeoBook
+; ticket decrypt based on python script by brotherguns5624
+
+:memory.dat
+
+[python:Decrypt Tickets (Required)]
+import geobook
+
+geobook.geobook_crypt(geobook.DECRYPT, savedata)
+
+
+; The cheats search for the marker that "Decrypt Tickets" leaves 32 bytes after
+; the tickets value, so they can't write over a value that is still encrypted.
+
+[9,999 Tickets]
+search "GEOTICKETDEC"
+write next (-32):0x0F270000
+
+[999,999 Tickets]
+search "GEOTICKETDEC"
+write next (-32):0x3F420F00
+
+
+[python:Encrypt Tickets (Required)]
+import geobook
+
+geobook.geobook_crypt(geobook.ENCRYPT, savedata)
