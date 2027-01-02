@@ -2,82 +2,27 @@
 ; GeoBook
 ; ticket decrypt based on python script by brotherguns5624
 
-; The tickets value is stored as base64( IV | AES-256-CBC( PKCS7( int32 ) ) ), 44 chars.
-; "Decrypt Tickets" replaces those 44 chars in place with:
-;   int32 LE tickets | 12 bytes PKCS7 padding | 16 bytes IV | "GEOTICKETDEC"
-; so the save size never changes. "Encrypt Tickets" puts the base64 text back.
-
 :memory.dat
 
 [python:Decrypt Tickets (Required)]
-import ucrypto
-import ubinascii
+import geobook
 
-# sha256("QubicGames.GeoGame.Tickets.AES256.Key.v1")
-key = ubinascii.unhexlify("e457e9e7cce1893d43568764c4c09701b518182f04c92311bf4306187c4cee1a")
-# record hash 0xECFC1626 | type 3 (string) | length 44
-header = ubinascii.unhexlify("2616fcec030000002c00000000000000")
+geobook.geobook_crypt(geobook.DECRYPT, savedata)
 
-pos = -1
-for off in range(0, len(savedata), 0x10000):
-    i = bytes(savedata[off:off + 0x10000 + 15]).find(header)
-    if i >= 0:
-        pos = off + i + 16
-        break
 
-if pos < 0:
-    raise Exception("Error: ticket record not found")
-
-slot = bytes(savedata[pos:pos + 44])
-if slot[32:] == b"GEOTICKETDEC":
-    print("Tickets are already decrypted")
-else:
-    raw = ubinascii.a2b_base64(slot)
-    if len(raw) != 32:
-        raise Exception("Error: invalid ticket data")
-    iv = raw[:16]
-    block = bytearray(raw[16:])
-    ucrypto.aes_cbc(ucrypto.DECRYPT, block, key, bytearray(iv))
-    if bytes(block[4:]) != b"\x0c" * 12:
-        raise Exception("Error: ticket decryption failed")
-    savedata[pos:pos + 44] = bytes(block) + iv + b"GEOTICKETDEC"
-    print("Tickets decrypted at offset", pos)
-
+; The cheats search for the marker that "Decrypt Tickets" leaves 32 bytes after
+; the tickets value, so they can't write over a value that is still encrypted.
 
 [9,999 Tickets]
-search 0x2616FCEC030000002C00000000000000
-write next 0x10:0x0F270000
+search "GEOTICKETDEC"
+write next (-32):0x0F270000
 
 [999,999 Tickets]
-search 0x2616FCEC030000002C00000000000000
-write next 0x10:0x3F420F00
+search "GEOTICKETDEC"
+write next (-32):0x3F420F00
 
 
 [python:Encrypt Tickets (Required)]
-import ucrypto
-import ubinascii
+import geobook
 
-# sha256("QubicGames.GeoGame.Tickets.AES256.Key.v1")
-key = ubinascii.unhexlify("e457e9e7cce1893d43568764c4c09701b518182f04c92311bf4306187c4cee1a")
-# record hash 0xECFC1626 | type 3 (string) | length 44
-header = ubinascii.unhexlify("2616fcec030000002c00000000000000")
-
-pos = -1
-for off in range(0, len(savedata), 0x10000):
-    i = bytes(savedata[off:off + 0x10000 + 15]).find(header)
-    if i >= 0:
-        pos = off + i + 16
-        break
-
-if pos < 0:
-    raise Exception("Error: ticket record not found")
-
-slot = bytes(savedata[pos:pos + 44])
-if slot[32:] != b"GEOTICKETDEC":
-    print("Tickets are already encrypted")
-else:
-    iv = slot[16:32]
-    block = bytearray(slot[:4] + b"\x0c" * 12)
-    ucrypto.aes_cbc(ucrypto.ENCRYPT, block, key, bytearray(iv))
-    savedata[pos:pos + 44] = ubinascii.b2a_base64(iv + bytes(block))[:44]
-    print("Tickets encrypted at offset", pos)
+geobook.geobook_crypt(geobook.ENCRYPT, savedata)
